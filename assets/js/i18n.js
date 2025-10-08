@@ -1,0 +1,42 @@
+
+// Simple bilingual dictionary (FR default). Extend as needed.
+const I18N = {
+  fr: {
+    nav:{home:"Accueil",about:"À propos",activities:"Activités",register:"Inscriptions",calendar:"Calendrier",donate:"Faire un don",programs:"Programmes",talents:"Canadian Football Talents",evolution:"Canadian Football Évolution",volunteer:"Bénévolat",gallery:"Galerie",contact:"Contact",privacy:"Confidentialité",terms:"Conditions"},
+    cta:{register:"S’inscrire",viewActivities:"Voir les activités",volunteer:"Devenir bénévole"},
+    home:{heroTitle:"En mouvement pour une jeunesse et une communauté en santé",heroSubtitle:"Des activités sportives inclusives pour les jeunes, les adultes et les familles.",upcoming:"Prochaines activités",cardYouth:"Jeunes (6–17 ans)",cardYouthDesc:"Soccer, Basketball, Danse urbaine, Camps d’été.",cardAdults:"Adultes (18+)",cardAdultsDesc:"Zumba, Yoga santé, Marche communautaire.",cardAll:"Tous âges",cardAllDesc:"Fête sportive annuelle, tournois, journées bien-être.",partners:"Nos partenaires",cftTitle:"Canadian Football Talents",cftDesc:"Une vitrine internationale pour nos jeunes joueurs.",learnMore:"En savoir plus"},
+    about:{title:"À propos de nous",subtitle:"Mission, vision, valeurs, historique et partenaires.",missionH:"Mission",mission:"Promouvoir la santé et l’inclusion sociale à travers le sport.",visionH:"Vision",vision:"Une communauté active, solidaire et en santé.",valuesH:"Valeurs",values:["Respect","Égalité","Entraide","Dynamisme"],teamH:"Notre équipe",team:"Direction, entraîneurs et bénévoles engagés pour la jeunesse.",partnersH:"Nos partenaires",partners:"Ville de Montréal, écoles et organismes communautaires."},
+    activities:{title:"Activités sportives",subtitle:"Jeunes (6–17), Adultes (18+) et Intergénérationnel."},
+    register:{title:"Inscriptions",subtitle:"Choisissez une activité et complétez vos informations.",paymentInfo:"Paiement sécurisé – redirection Stripe/PayPal (démo)."},
+    calendar:{title:"Calendrier des activités",download:"Télécharger le calendrier (.ics)"},
+    donate:{title:"Faire un don",subtitle:"Aidez-nous à financer l’accès au sport et l’inclusion.",whyH:"Pourquoi donner ?",why1:"Accès au sport pour tous, y compris les milieux modestes.",why2:"Impact social et éducatif concret.",why3:"Soutien au programme Canadian Football Talents.",once:"Don unique",monthly:"Don mensuel"},
+    talents:{lede:"Une vitrine pour la jeunesse canadienne du football.",missionH:"Notre mission",m1:"Détecter les meilleurs profils au Québec et au Canada.",m2:"Former sur les plans sportif, mental et éducatif.",m3:"Participer à des compétitions internationales.",m4:"Créer des opportunités concrètes dans des clubs et académies.",m5:"Promouvoir le football canadien à l’échelle mondiale.",socialH:"Dimension sociale et éducative",s1:"Égalité des chances et inclusion.",s2:"Accompagnement scolaire et personnel.",s3:"Environnement propice à l’épanouissement et à l’excellence.",epernayH:"Tournoi International d'Épernay",epernayP:"Épernay : opportunité de haut niveau pour nos jeunes joueurs de se mesurer à l’élite européenne et attirer des recruteurs.",fundH:"Objectif de financement",fundP:"Financer intégralement voyage, hébergement, transport, repas, équipement et frais de tournoi.",support:"Soutenir le projet",contact:"Devenir partenaire"},
+    evo:{lede:"Programme de développement personnalisé, stages et mentorat.",pathH:"Parcours évolutif",pathP:"De l’initiation à l’élite : évaluations, objectifs et plan d’entraînement.",leagueH:"Ligue de soccer des jeunes canadiens",leagueP:"Compétitions régulières, arbitrage formateur et esprit sportif."},
+    vol:{title:"Bénévolat & Recrutement",whyH:"Pourquoi s’impliquer ?",whyP:"Impact local, inclusion, santé et réussite de la jeunesse.",rolesH:"Profils recherchés",r1:"Entraîneurs et animateurs",r2:"Logistique & événements",r3:"Communication & médias",role:"Rôle souhaité"},
+    
+    gallery:{title:"Galerie"},
+    contact:{title:"Contact"},
+    privacy:{title:"Politique de confidentialité",p:"Nous respectons votre vie privée et appliquons des mesures de sécurité conformes."},
+    terms:{title:"Conditions d’utilisation",p:"En utilisant ce site, vous acceptez ces conditions."},
+    form:{activity:"Activité",name:"Nom complet",email:"Email",phone:"Téléphone",age:"Âge de l’inscrit",guardian:"Parent/Tuteur (si mineur)",guardianName:"Nom du parent/tuteur",guardianPhone:"Téléphone du parent/tuteur",health:"Fiche santé (PDF)",consent:"Consentement parental (PDF pour mineurs)",submit:"Envoyer",message:"Message"}
+  },
+  en: {
+    nav:{home:"Home",about:"About",activities:"Activities",register:"Register",calendar:"Calendar",donate:"Donate",programs:"Programs",talents:"Canadian Football Talents",evolution:"Canadian Football Evolution",volunteer:"Volunteer",gallery:"Gallery",contact:"Contact",privacy:"Privacy",terms:"Terms"},
+    cta:{register:"Register",viewActivities:"View activities",volunteer:"Become a volunteer"},
+    home:{heroTitle:"Moving for a healthy and united community",heroSubtitle:"Inclusive sports for youth, adults and families.",upcoming:"Upcoming activities",cardYouth:"Youth (6–17)",cardYouthDesc:"Soccer, Basketball, Urban dance, Summer camps.",cardAdults:"Adults (18+)",cardAdultsDesc:"Zumba, Wellness yoga, Community walk.",cardAll:"All Ages",cardAllDesc:"Annual sports day, tournaments, wellness days.",partners:"Our partners",cftTitle:"Canadian Football Talents",cftDesc:"An international showcase for our young players.",learnMore:"Learn more"},
+    about:{title:"About us",subtitle:"Mission, vision, values, history and partners.",missionH:"Mission",mission:"Promote health and social inclusion through sport.",visionH:"Vision",vision:"An active, caring and healthy community.",valuesH:"Values",values:["Respect","Equality","Mutual aid","Dynamism"],teamH:"Our team",team:"Leadership, coaches and dedicated volunteers.",partnersH:"Our partners",partners:"City of Montréal, schools and community groups."},
+    activities:{title:"Activities",subtitle:"Youth (6–17), Adults (18+) and Intergenerational."},
+    register:{title:"Register",subtitle:"Choose an activity and complete your details.",paymentInfo:"Secure payment – Stripe/PayPal redirect (demo)."},
+    calendar:{title:"Activities calendar",download:"Download calendar (.ics)"},
+    donate:{title:"Donate",subtitle:"Help fund access to sport and inclusion.",whyH:"Why donate?",why1:"Access to sport for all, incl. modest backgrounds.",why2:"Tangible social and educational impact.",why3:"Support the Canadian Football Talents program.",once:"One-time",monthly:"Monthly"},
+    talents:{lede:"A showcase for Canadian youth football.",missionH:"Our mission",m1:"Identify the best profiles across Québec and Canada.",m2:"Provide athletic, mental and educational training.",m3:"Compete internationally.",m4:"Create concrete opportunities in clubs and academies.",m5:"Promote Canadian football worldwide.",socialH:"Social & educational dimension",s1:"Equal opportunity & inclusion.",s2:"Academic and personal support.",s3:"Environment for fulfillment and excellence.",epernayH:"Épernay International Tournament",epernayP:"Épernay: elite European competition and recruiter exposure.",fundH:"Funding goal",fundP:"Fully cover travel, lodging, transport, meals, equipment and tournament fees.",support:"Support the project",contact:"Become a partner"},
+    evo:{lede:"Personalized development, camps and mentorship.",pathH:"Progressive pathway",pathP:"From initiation to elite: assessments, objectives and training plan.",leagueH:"Canadian Youth Soccer League",leagueP:"Regular competitions, formative refereeing and sportsmanship."},
+    vol:{title:"Volunteering & Recruitment",whyH:"Why volunteer?",whyP:"Local impact, inclusion, health and youth success.",rolesH:"Roles we seek",r1:"Coaches and facilitators",r2:"Logistics & events",r3:"Comms & media",role:"Desired role"},
+    
+    gallery:{title:"Gallery"},
+    contact:{title:"Contact"},
+    privacy:{title:"Privacy Policy",p:"We respect your privacy and apply appropriate safeguards."},
+    terms:{title:"Terms of Use",p:"By using this site you agree to these terms."},
+    form:{activity:"Activity",name:"Full name",email:"Email",phone:"Phone",age:"Participant age",guardian:"Parent/Guardian (if minor)",guardianName:"Parent/Guardian name",guardianPhone:"Parent/Guardian phone",health:"Health form (PDF)",consent:"Parental consent (PDF for minors)",submit:"Submit",message:"Message"}
+  }
+};

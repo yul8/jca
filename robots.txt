@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://associationcanadienne.ca/sitemap.xml
